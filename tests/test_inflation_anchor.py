@@ -343,7 +343,13 @@ def test_the_inflation_lens_is_untouched_by_this_mandate(cache_snapshot):
 
     assert rep_after["score"] == rep_before["score"]
     assert rep_after["health_z"] == rep_before["health_z"]
-    assert rep_after["n_series"] == rep_before["n_series"] == 2
+    assert rep_after["n_series"] == rep_before["n_series"] >= 2
+    # кои серии носи лещата идва от каталога, не от зашито число (ПРОЛЕТР4 добави BG_PPI, 28.11.2026);
+    # мандатът казва само, че контекстната серия не влиза в нея
+    keys_after = [s["key"] for s in rep_after["series"]]
+    assert PERCEIVED not in keys_after
+    assert keys_after == [s["key"] for s in rep_before["series"]]
+    assert {"BG_HICP", "BG_HICP_CORE"} <= set(keys_after)
 
 
 def test_the_live_anchor_sentences_read_the_real_numbers(cache_snapshot):
