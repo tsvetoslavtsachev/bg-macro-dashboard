@@ -3,19 +3,19 @@
   "schema": "bg-macro-state v1",
   "engine": "robust-z-10y-mad",
   "as_of_date": "2026-12-12",
-  "generated_at": "2026-12-12T10:17:19+00:00",
+  "generated_at": "2026-12-12T17:16:23+00:00",
   "note_bg": "НАБЛЮДЕНИЕ, НЕ СИГНАЛ — уредът наблюдава състояние, не издава сигнал за действие.",
   "executive_summary": {
-    "composite_score": 33.1,
+    "composite_score": 34.6,
     "regime_key": "recessionary",
     "regime_label_bg": "РЕЦЕСИОНЕН",
     "regime_color": "#d50000",
     "n_series": 25,
     "n_lenses": 7,
     "temp_count": 2,
-    "k1_ratio": 0.0807,
+    "k1_ratio": 0.1069,
     "composition": "30s7l-455f5ece",
-    "tension_sentence": "8% от лещовата енергия се погасява в средното — композитът е по-спокоен от състоянието; тежи външният сектор (+4.4 т.), крепи пазарът на труда (-2.9 т.)."
+    "tension_sentence": "11% от лещовата енергия се погасява в средното — композитът е по-спокоен от състоянието; тежи външният сектор (+4.6 т.), крепи пазарът на труда (-2.7 т.)."
   },
   "lenses": {
     "inflation": {
@@ -29,13 +29,13 @@
       "n_series": 3
     },
     "growth": {
-      "score": 35.5,
-      "health_z": -0.597,
+      "score": 43.3,
+      "health_z": -0.272,
       "n_series": 7
     },
     "credit": {
-      "score": 44.7,
-      "health_z": -0.214,
+      "score": 42.7,
+      "health_z": -0.293,
       "n_series": 5
     },
     "external": {
@@ -44,8 +44,8 @@
       "n_series": 2
     },
     "property": {
-      "score": 51.6,
-      "health_z": 0.064,
+      "score": 53.1,
+      "health_z": 0.125,
       "n_series": 3
     },
     "fiscal": {
