@@ -1,6 +1,6 @@
 {
   "region": "BG",
-  "last_updated": "2026-12-14T23:41:27.019199Z",
+  "last_updated": "2026-12-19T08:28:40.054434Z",
   "years_included": 10,
   "series_count": 30,
   "series": {
@@ -1201,16 +1201,16 @@
         "date": "2026-11-01",
         "stale": false,
         "periods_behind": 0,
-        "value": 4.7,
-        "yoy_change": 1.7000000000000002,
-        "percentile": 79.3,
+        "value": 4.8,
+        "yoy_change": 1.7999999999999998,
+        "percentile": 80.2,
         "percentile_window": "10г",
         "z_score": null,
-        "z_raw": 1.349,
-        "health_z": -0.518,
+        "z_raw": 1.405,
+        "health_z": -0.574,
         "dev_sigma": null,
         "severity": null,
-        "score": 37.3,
+        "score": 36.0,
         "direction": null,
         "regime": null
       },
@@ -1455,7 +1455,7 @@
           4.2,
           4.2,
           4.5,
-          4.7
+          4.8
         ]
       }
     },
@@ -3778,19 +3778,19 @@
         "narrative_hint": "Другата половина на жилищния въпрос — купуването И наемането се преоценяват заедно; дискриминаторът на двете хипотези за кредитно-жилищния бум."
       },
       "latest": {
-        "date": "2026-10-01",
+        "date": "2026-11-01",
         "stale": false,
-        "periods_behind": 1,
-        "value": 6.7,
-        "yoy_change": -5.1000000000000005,
-        "percentile": 66.9,
+        "periods_behind": 0,
+        "value": 6.6,
+        "yoy_change": -5.200000000000001,
+        "percentile": 66.1,
         "percentile_window": "10г",
         "z_score": null,
-        "z_raw": 0.815,
-        "health_z": 0.815,
+        "z_raw": 0.728,
+        "health_z": 0.728,
         "dev_sigma": null,
         "severity": null,
-        "score": 69.3,
+        "score": 67.4,
         "direction": null,
         "regime": null
       },
@@ -3913,7 +3913,8 @@
           "2026-07-01",
           "2026-08-01",
           "2026-09-01",
-          "2026-10-01"
+          "2026-10-01",
+          "2026-11-01"
         ],
         "values": [
           1.0,
@@ -4033,7 +4034,8 @@
           8.5,
           7.1,
           7.6,
-          6.7
+          6.7,
+          6.6
         ]
       }
     },
