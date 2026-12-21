@@ -68,6 +68,18 @@ def reading(cache_snapshot):
     return rents_epochs_reading(cache_snapshot[RENTS])
 
 
+#: Последният месец, който мандатът е виждал, когато котвите са мерени (29.07.2026).
+ANCHOR_END = "2026-06-30"
+
+
+@pytest.fixture(scope="module")
+def anchor_reading(cache_snapshot):
+    """Прочитът до ANCHOR_END. Текущата епоха е ОТВОРЕНА и медианата ѝ се мести с
+    всеки месец; котва върху нея се мери върху затворен прозорец (21.12.2026:
+    7.9 → 7.6 само от нови данни, ходът спря без нищо счупено)."""
+    return rents_epochs_reading(cache_snapshot[RENTS].loc[:ANCHOR_END])
+
+
 # ═════════════════════════════════════════════════════════════════════════════
 # КОНСОЛИДАЦИЯТА — епохните граници на ЕДНО място
 # ═════════════════════════════════════════════════════════════════════════════
@@ -113,10 +125,10 @@ def test_the_open_epoch_label_says_now_instead_of_a_year_someone_must_move():
 # ЖИВИЯТ ПРОЧИТ — от комитнатия кеш
 # ═════════════════════════════════════════════════════════════════════════════
 
-def test_the_three_comparable_epochs_match_the_mandate_anchors(reading):
-    """Живо проверено 29.07.2026 — котвите с допуск, не точка."""
-    by_key = reading["by_key"]
-    assert [e["key"] for e in reading["epochs"]] == ["calm", "crisis", "current"]
+def test_the_three_comparable_epochs_match_the_mandate_anchors(anchor_reading):
+    """Живо проверено 29.07.2026 — котвите с допуск, не точка, до ANCHOR_END."""
+    by_key = anchor_reading["by_key"]
+    assert [e["key"] for e in anchor_reading["epochs"]] == ["calm", "crisis", "current"]
 
     assert by_key["calm"]["median"] == pytest.approx(1.0, abs=0.2)
     assert by_key["crisis"]["median"] == pytest.approx(6.6, abs=0.3)
