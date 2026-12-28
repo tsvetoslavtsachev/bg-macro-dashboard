@@ -2,7 +2,7 @@
   "BG_GDP_YOY": {
     "source_id": "namq_10_gdp?geo=BG&unit=CLV_PCH_SM&na_item=B1GQ&s_adj=SCA",
     "schedule": "quarterly",
-    "last_fetched": "2026-12-26T08:57:56.628625",
+    "last_fetched": "2026-12-28T14:56:57.172600",
     "last_observation": "2026-07-01",
     "n_observations": 119,
     "data": {
@@ -130,7 +130,7 @@
   "BG_INDPRO": {
     "source_id": "sts_inpr_m?geo=BG&nace_r2=B-D&s_adj=CA&indic_bt=PRD&unit=I21",
     "schedule": "monthly",
-    "last_fetched": "2026-12-26T08:57:57.519321",
+    "last_fetched": "2026-12-28T14:56:58.422776",
     "last_observation": "2026-10-01",
     "n_observations": 322,
     "data": {
@@ -461,7 +461,7 @@
   "BG_CONS": {
     "source_id": "namq_10_gdp?geo=BG&unit=CLV_PCH_SM&na_item=P31_S14_S15&s_adj=SCA",
     "schedule": "quarterly",
-    "last_fetched": "2026-12-26T08:57:58.600940",
+    "last_fetched": "2026-12-28T14:56:59.448016",
     "last_observation": "2026-07-01",
     "n_observations": 119,
     "data": {
@@ -589,7 +589,7 @@
   "BG_ESI": {
     "source_id": "ei_bssi_m_r2?geo=BG&indic=BS-ESI-I&s_adj=SA",
     "schedule": "monthly",
-    "last_fetched": "2026-12-26T08:57:59.481118",
+    "last_fetched": "2026-12-28T14:57:00.611570",
     "last_observation": "2026-11-01",
     "n_observations": 407,
     "data": {
@@ -1005,7 +1005,7 @@
   "BG_HICP": {
     "source_id": "prc_hicp_minr?geo=BG&coicop18=TOTAL&unit=RCH_A",
     "schedule": "monthly",
-    "last_fetched": "2026-12-26T08:58:01.217852",
+    "last_fetched": "2026-12-28T14:57:02.665667",
     "last_observation": "2026-11-01",
     "n_observations": 348,
     "data": {
@@ -1362,7 +1362,7 @@
   "BG_HICP_CORE": {
     "source_id": "prc_hicp_minr?geo=BG&coicop18=TOT_X_NRG_FOOD&unit=RCH_A",
     "schedule": "monthly",
-    "last_fetched": "2026-12-26T08:58:02.113328",
+    "last_fetched": "2026-12-28T14:57:03.842804",
     "last_observation": "2026-11-01",
     "n_observations": 348,
     "data": {
@@ -1719,7 +1719,7 @@
   "BG_UNRATE": {
     "source_id": "une_rt_m?geo=BG&unit=PC_ACT&sex=T&age=TOTAL&s_adj=SA",
     "schedule": "monthly",
-    "last_fetched": "2026-12-26T08:58:03.883744",
+    "last_fetched": "2026-12-28T14:57:06.262365",
     "last_observation": "2026-10-01",
     "n_observations": 322,
     "data": {
@@ -2050,7 +2050,7 @@
   "BG_WAGES": {
     "source_id": "namq_10_a10?geo=BG&unit=CP_MEUR&nace_r2=TOTAL&na_item=D1&s_adj=SCA",
     "schedule": "quarterly",
-    "last_fetched": "2026-12-26T08:58:05.041458",
+    "last_fetched": "2026-12-28T14:57:08.103894",
     "last_observation": "2026-07-01",
     "n_observations": 127,
     "data": {
@@ -2186,7 +2186,7 @@
   "BG_LT_RATE": {
     "source_id": "irt_lt_mcby_m?geo=BG",
     "schedule": "monthly",
-    "last_fetched": "2026-12-26T08:58:08.142254",
+    "last_fetched": "2026-12-28T14:57:11.309294",
     "last_observation": "2026-11-01",
     "n_observations": 287,
     "data": {
@@ -2482,7 +2482,7 @@
   "BG_CA_GDP": {
     "source_id": "bop_gdp6_q?geo=BG&bop_item=CA&stk_flow=BAL&partner=WRL_REST",
     "schedule": "quarterly",
-    "last_fetched": "2026-12-26T08:58:06.178864",
+    "last_fetched": "2026-12-28T14:57:09.142838",
     "last_observation": "2026-04-01",
     "n_observations": 114,
     "data": {
@@ -2605,7 +2605,7 @@
   "BG_TRADE_GS": {
     "source_id": "bop_gdp6_q?geo=BG&bop_item=GS&stk_flow=BAL&partner=WRL_REST",
     "schedule": "quarterly",
-    "last_fetched": "2026-12-26T08:58:07.237555",
+    "last_fetched": "2026-12-28T14:57:10.152140",
     "last_observation": "2026-04-01",
     "n_observations": 114,
     "data": {
@@ -2728,7 +2728,7 @@
   "BG_HPI": {
     "source_id": "prc_hpi_q?geo=BG&purchase=TOTAL&unit=RCH_A",
     "schedule": "quarterly",
-    "last_fetched": "2026-12-26T08:58:08.936787",
+    "last_fetched": "2026-12-28T14:57:12.332870",
     "last_observation": "2026-04-01",
     "n_observations": 82,
     "data": {
@@ -2819,7 +2819,7 @@
   "BG_CONSTR": {
     "source_id": "sts_copr_m?geo=BG&nace_r2=F&s_adj=CA&indic_bt=PRD&unit=I21",
     "schedule": "monthly",
-    "last_fetched": "2026-12-26T08:58:09.831514",
+    "last_fetched": "2026-12-28T14:57:13.481820",
     "last_observation": "2026-10-01",
     "n_observations": 322,
     "data": {
@@ -3150,7 +3150,7 @@
   "BG_PERMITS": {
     "source_id": "sts_cobp_q?geo=BG&indic_bt=BPRM_SQM&cpa2_1=CPA_F41001&s_adj=SCA&unit=I21",
     "schedule": "quarterly",
-    "last_fetched": "2026-12-26T08:58:10.976125",
+    "last_fetched": "2026-12-28T14:57:14.502988",
     "last_observation": "2026-07-01",
     "n_observations": 107,
     "data": {
@@ -3266,7 +3266,7 @@
   "BG_INFL_PERCEIVED": {
     "source_id": "ei_bsco_m?geo=BG&indic=BS-PT-LY&s_adj=SA&unit=BAL",
     "schedule": "monthly",
-    "last_fetched": "2026-12-26T08:58:02.992462",
+    "last_fetched": "2026-12-28T14:57:05.071668",
     "last_observation": "2026-11-01",
     "n_observations": 307,
     "data": {
@@ -3582,7 +3582,7 @@
   "BG_GOV_BALANCE": {
     "source_id": "gov_10q_ggnfa?geo=BG&unit=PC_GDP&s_adj=NSA&sector=S13&na_item=B9",
     "schedule": "quarterly",
-    "last_fetched": "2026-12-26T08:58:12.696273",
+    "last_fetched": "2026-12-28T14:57:16.715040",
     "last_observation": "2026-04-01",
     "n_observations": 110,
     "data": {
@@ -3701,7 +3701,7 @@
   "BG_GOV_DEBT": {
     "source_id": "gov_10q_ggdebt?geo=BG&na_item=GD&sector=S13&unit=PC_GDP",
     "schedule": "quarterly",
-    "last_fetched": "2026-12-26T08:58:13.502506",
+    "last_fetched": "2026-12-28T14:57:17.716326",
     "last_observation": "2026-04-01",
     "n_observations": 111,
     "data": {
@@ -3821,7 +3821,7 @@
   "BG_RENTS": {
     "source_id": "prc_hicp_minr?geo=BG&coicop18=CP041&unit=RCH_A",
     "schedule": "monthly",
-    "last_fetched": "2026-12-26T08:58:11.886897",
+    "last_fetched": "2026-12-28T14:57:15.697779",
     "last_observation": "2026-11-01",
     "n_observations": 348,
     "data": {
@@ -4178,7 +4178,7 @@
   "BG_NGDP": {
     "source_id": "namq_10_gdp?geo=BG&unit=CP_MEUR&na_item=B1GQ&s_adj=NSA",
     "schedule": "quarterly",
-    "last_fetched": "2026-12-26T08:58:00.306536",
+    "last_fetched": "2026-12-28T14:57:01.653769",
     "last_observation": "2026-07-01",
     "n_observations": 127,
     "data": {
@@ -4314,7 +4314,7 @@
   "BG_SERVICES_CONF": {
     "source_id": "ei_bsse_m_r2?geo=BG&indic=BS-SCI&s_adj=SA&unit=BAL",
     "schedule": "monthly",
-    "last_fetched": "2026-12-26T08:58:14.384489",
+    "last_fetched": "2026-12-28T14:57:18.896485",
     "last_observation": "2026-11-01",
     "n_observations": 295,
     "data": {
@@ -4618,7 +4618,7 @@
   "BG_CONS_CONF": {
     "source_id": "ei_bsco_m?geo=BG&indic=BS-CSMCI&s_adj=SA&unit=BAL",
     "schedule": "monthly",
-    "last_fetched": "2026-12-26T08:58:15.309301",
+    "last_fetched": "2026-12-28T14:57:20.544109",
     "last_observation": "2026-11-01",
     "n_observations": 307,
     "data": {
@@ -4934,7 +4934,7 @@
   "BG_RETAIL": {
     "source_id": "sts_trtu_m?geo=BG&nace_r2=G47&indic_bt=VOL_SLS&s_adj=SCA&unit=I21",
     "schedule": "monthly",
-    "last_fetched": "2026-12-26T08:58:16.204472",
+    "last_fetched": "2026-12-28T14:57:21.711333",
     "last_observation": "2026-10-01",
     "n_observations": 322,
     "data": {
@@ -5265,7 +5265,7 @@
   "BG_PPI": {
     "source_id": "sts_inppd_m?geo=BG&nace_r2=B-E36&indic_bt=PRC_PRR_DOM&s_adj=NSA&unit=I21",
     "schedule": "monthly",
-    "last_fetched": "2026-12-26T08:58:17.532482",
+    "last_fetched": "2026-12-28T14:57:22.881734",
     "last_observation": "2026-10-01",
     "n_observations": 322,
     "data": {
@@ -5596,7 +5596,7 @@
   "BG_EMPLOYMENT": {
     "source_id": "namq_10_pe?geo=BG&unit=THS_PER&na_item=EMP_DC&s_adj=SCA",
     "schedule": "quarterly",
-    "last_fetched": "2026-12-26T08:58:18.366716",
+    "last_fetched": "2026-12-28T14:57:23.902543",
     "last_observation": "2026-07-01",
     "n_observations": 127,
     "data": {
@@ -5732,7 +5732,7 @@
   "DE_LT_RATE": {
     "source_id": "irt_lt_mcby_m?geo=DE",
     "schedule": "monthly",
-    "last_fetched": "2026-12-26T08:58:19.246800",
+    "last_fetched": "2026-12-28T14:57:25.076265",
     "last_observation": "2026-11-01",
     "n_observations": 563,
     "data": {

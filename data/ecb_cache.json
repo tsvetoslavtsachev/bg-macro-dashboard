@@ -2,7 +2,7 @@
   "BG_LOANS_NFC": {
     "source_id": "BSI/M.BG.N.A.A20.A.1.U6.2240.Z01.E",
     "schedule": "quarterly",
-    "last_fetched": "2026-12-26T08:58:21.712398",
+    "last_fetched": "2026-12-28T14:57:58.656068",
     "last_observation": "2026-10-01",
     "n_observations": 154,
     "data": {
@@ -165,7 +165,7 @@
   "BG_LOANS_HH": {
     "source_id": "BSI/M.BG.N.A.A20.A.1.U6.2250.Z01.E",
     "schedule": "quarterly",
-    "last_fetched": "2026-12-26T08:58:22.582296",
+    "last_fetched": "2026-12-28T14:58:20.858925",
     "last_observation": "2026-10-01",
     "n_observations": 154,
     "data": {
@@ -328,7 +328,7 @@
   "BG_LENDING_RATE": {
     "source_id": "MIR/M.BG.B.A2A.A.R.A.2240.EUR.N",
     "schedule": "monthly",
-    "last_fetched": "2026-12-26T08:58:20.833669",
+    "last_fetched": "2026-12-28T14:57:43.715798",
     "last_observation": "2026-10-01",
     "n_observations": 238,
     "data": {
