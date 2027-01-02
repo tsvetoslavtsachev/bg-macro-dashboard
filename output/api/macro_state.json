@@ -3,7 +3,7 @@
   "schema": "bg-macro-state v1",
   "engine": "robust-z-10y-mad",
   "as_of_date": "2027-01-02",
-  "generated_at": "2027-01-02T08:39:38+00:00",
+  "generated_at": "2027-01-02T09:32:28+00:00",
   "note_bg": "НАБЛЮДЕНИЕ, НЕ СИГНАЛ — уредът наблюдава състояние, не издава сигнал за действие.",
   "executive_summary": {
     "composite_score": 34.5,
